@@ -16,7 +16,7 @@ Container fur einen neuen Datensatz. Er enthält 2 Subcontainer: **data-interlud
    <h3>Name der Institution</h3>
 </div>
 ``` 
-Der "data-interlude" container enthält lediglich eine Überschrift der 3. Ebene. Dieser dient zur Überschrift des Datensatzes
+Der "data-interlude" Container enthält lediglich eine Überschrift der 3. Ebene. Dieser dient zur Angabe der Institution
 
 ### data-point
 Enthält alle Beschreibungen des Datensatzes inklusive Bild, Beschreibung und Dateityp.
