@@ -1,6 +1,6 @@
 Neue Daten können eingepflegt werden, in dem die Datei [/daten/index.html](https://github.com/okfde/codingdavinci.de/blob/gh-pages/daten/index.html) editiert wird.
 
-Um ein neues Datenset einzupflegen kann folgendes template verwendet werden. Die Datenseite wird mittels JavaScript anhand der unten angegeben Struktur gerendert.
+Um ein neues Datenset einzupflegen kann das unten angegebene Template verwendet werden. Das Auswahlmenü wird anhand dieser Struktur generiert.
 
 ##Elemente 
 
