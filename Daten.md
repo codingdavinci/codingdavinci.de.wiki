@@ -13,7 +13,7 @@ Container fur einen neuen Datensatz. Er enthält 2 Subcontainer: **data-interlud
 ### data-interlude
 ```
 <div class="data-interlude">
-   <h3>Name des Datensatzes</h3>
+   <h3>Name der Institution</h3>
 </div>
 ``` 
 Der "data-interlude" container enthält lediglich eine Überschrift der 3. Ebene. Dieser dient zur Überschrift des Datensatzes
