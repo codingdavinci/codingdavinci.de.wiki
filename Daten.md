@@ -8,7 +8,7 @@ Um ein neues Datenset einzupflegen kann folgendes template verwendet werden. Die
 ```
 <div class="data-entry" id="datasetname"></div>
 ```
-Container fur einen neuen Datensatz. Er enthält 2 Subcontainer: **data-interlude** für die Überschrift und **data-media** für die Beschreibung.
+Container fur einen neuen Datensatz. Er enthält 2 Subcontainer: **data-interlude** für die Angaben zur Institution und **data-point** für die einzelnen veröffentlichten Datensätze. Es kann also mehrere "data-point" Sektionen geben.
 
 ### data-interlude
 ```
@@ -59,6 +59,7 @@ Enthält alle Beschreibungen des Datensatzes inklusive Bild, Beschreibung und Da
 </div>
 ```
 
+## Beispiel: Nachlass Karl Lutz - Stadtarchiv Speyer
 
 ```
 <div class="data-entry" id="stadtarchiv-speyer">
