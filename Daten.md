@@ -1,8 +1,6 @@
 Neue Daten können eingepflegt werden, in dem die Datei [/daten/index.html](https://github.com/okfde/codingdavinci.de/blob/gh-pages/daten/index.html) editiert wird.
 
-**Achtung:** Erfahrung mit HTML sind zur Editierung unbedingt notwendig
-
-Um ein neues Datenset einzupflegen kann folgendes template verwendet werden
+Um ein neues Datenset einzupflegen kann folgendes template verwendet werden. Die Datenseite wird mittels JavaScript anhand der unten angegeben Struktur gerendert 
 
 ```
 <div class="data-entry" id="stadtarchiv-speyer">
