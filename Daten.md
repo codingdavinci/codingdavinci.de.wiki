@@ -1,6 +1,64 @@
 Neue Daten können eingepflegt werden, in dem die Datei [/daten/index.html](https://github.com/okfde/codingdavinci.de/blob/gh-pages/daten/index.html) editiert wird.
 
-Um ein neues Datenset einzupflegen kann folgendes template verwendet werden. Die Datenseite wird mittels JavaScript anhand der unten angegeben Struktur gerendert 
+Um ein neues Datenset einzupflegen kann folgendes template verwendet werden. Die Datenseite wird mittels JavaScript anhand der unten angegeben Struktur gerendert.
+
+##Elemente 
+
+### data-entry
+```
+<div class="data-entry" id="datasetname"></div>
+```
+Container fur einen neuen Datensatz. Er enthält 2 Subcontainer: **data-interlude** für die Überschrift und **data-media** für die Beschreibung.
+
+### data-interlude
+```
+<div class="data-interlude">
+   <h3>Name des Datensatzes</h3>
+</div>
+``` 
+Der "data-interlude" container enthält lediglich eine Überschrift der 3. Ebene. Dieser dient zur Überschrift des Datensatzes
+
+### data-point
+Enthält alle Beschreibungen des Datensatzes inklusive Bild, Beschreibung und Dateityp.
+```
+<div class="data-point">
+   <div class="data-media">
+      <div class="thumbnail">
+	<img src="|Pfad zum Bild|" alt="Bildbeschreibung"/>
+      </div>
+   </div>
+   <div class="data-content">
+      <h4>Kurzbeschreibung</h4>
+      <p>Ausführliche Beschreibung</p>
+   </div>
+   <div class="data-meta">
+      <dl>
+         <dt>Namensnennung</dt>
+         <dd>Name der Institution</dd>
+
+	 <dt>Lizenz</dt>
+	 <dd class="data-license">
+	   <span class="label label-danger">Lizenz</span>
+	 </dd>
+	 <dt>Dateityp</dt>
+	 <dd class="data-type">
+	    <span class="label label-info">Dateityp1</span>
+	    <span class="label label-info">Dateityp2</span>
+	 </dd>
+	 <dt>Jahr</dt>
+	    <dd class="data-year">
+	       <span class="label label-warning">Jahr der Veröffentlichung</span>
+	    </dd>
+	 <dt>Links</dt>
+	    <dd>
+	       <a href="#">Metadaten</a><br/>
+	       <a href="#">Fotos</a><br/>
+	    </dd>
+	 </dl>
+    </div>
+</div>
+```
+
 
 ```
 <div class="data-entry" id="stadtarchiv-speyer">
